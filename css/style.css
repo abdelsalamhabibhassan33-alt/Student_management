@@ -1,0 +1,6 @@
+/* Small custom tweaks on top of Bootstrap */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.card-auth { max-width: 440px; margin: 3rem auto; }
+.table thead { background-color: #0d6efd; color: #fff; }
+.action-btns .btn { margin-right: .25rem; }
